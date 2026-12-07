@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-06T15:47:51.988Z",
+  "generatedAt": "2026-12-07T19:53:30.704Z",
   "source": {
     "name": "Launch Library 2 — The Space Devs",
     "url": "https://thespacedevs.com/llapi"
   },
   "counts": {
-    "launches": 888,
-    "flown": 753,
-    "upcoming": 135,
+    "launches": 890,
+    "flown": 754,
+    "upcoming": 136,
     "rockets": 12
   },
   "records": {
     "landings": {
-      "attempted": 726,
-      "landed": 697
+      "attempted": 727,
+      "landed": 698
     },
-    "reflights": 640,
+    "reflights": 641,
     "mostFlownBooster": {
       "serial": "B1067",
       "flights": 37,
@@ -28,7 +28,7 @@
     },
     "crewedFlights": 22,
     "humansFlown": 77,
-    "successStreak": 238,
+    "successStreak": 239,
     "busiestYear": {
       "year": 2025,
       "flights": 170
