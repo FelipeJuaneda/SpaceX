@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-17T13:25:35.625Z",
+  "generatedAt": "2026-12-19T12:29:25.090Z",
   "source": {
     "name": "Launch Library 2 — The Space Devs",
     "url": "https://thespacedevs.com/llapi"
   },
   "counts": {
-    "launches": 892,
+    "launches": 893,
     "flown": 757,
-    "upcoming": 135,
+    "upcoming": 136,
     "rockets": 12
   },
   "records": {
